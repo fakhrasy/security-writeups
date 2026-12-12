@@ -4,6 +4,9 @@
 [![Tools](https://img.shields.io/badge/Tools-Burp%20Suite%20%7C%20Kali%20Linux-1a1a2e?style=flat-square&logo=kalilinux&logoColor=white)](https://github.com/fakhrasy)
 [![Method](https://img.shields.io/badge/Method-OWASP%20Top%2010-f5c542?style=flat-square&logo=owasp&logoColor=black)](https://owasp.org/Top10/)
 
+
+![Security Writeups preview — SQL injection, brute force, OWASP checklist](docs/preview.svg)
+
 Web application security notes, case studies, and checklists by **Fakhri Rasyid** — cybersecurity enthusiast and Information Systems student at Cyber University, Jakarta.
 
 Everything here is written from coursework, CTF competitions, and authorized lab work. Targets are anonymized, no personal data, credentials, or screenshots with identities are published, and findings are shared for defense: how the bug class works, why it matters, and how to fix it.
